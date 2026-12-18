@@ -1,0 +1,20 @@
+# Never commit raw ScubaGear output or anything that can identify the real tenant
+*.json
+*.csv
+*.log
+ScubaResults*
+RegoOutput*
+ActionPlan*
+RiskyApps*
+DebugLogs/
+M365BaselineConformance_*/
+Rescan/
+raw/
+changes-log.md
+*-output.txt
+ai-ready*
+
+# Local tooling
+.vscode/
+Thumbs.db
+desktop.ini
